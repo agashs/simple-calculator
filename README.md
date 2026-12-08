@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Simple Calculator using React
 
 ## Aim
@@ -26,3 +27,6 @@ Open http://localhost:3000 in your browser.
 ```bash
 npm run build
 ```
+=======
+# simple-calculator
+>>>>>>> 501db4c980170ddcfc06588354079ee90a717e0b
